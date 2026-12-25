@@ -2,7 +2,9 @@
 
 * `arslan` is rebuilt with the current ggseg.extra pipeline as an S7
   `ggseg_atlas`; `region` now follows the label/region/display contract and
-  `display` keeps the source spelling. Requires ggseg.formats >= 0.0.4.9073.
+  `display` keeps the source spelling. The geometry is also polished
+  (simplified and smoothed), which makes the package markedly smaller.
+  Requires ggseg.formats >= 0.0.4.9073.
 
 # ggsegArslan 2.0.2
 
