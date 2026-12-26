@@ -12,7 +12,7 @@ A \link[ggseg.formats:ggseg_atlas]{ggseg.formats::ggseg_atlas} object (cortical)
 \description{
 Brain atlas for the Arslan multi-level parcellation of the cerebral cortex
 using resting-state fMRI with 50 regions. Contains both 2D polygon
-geometry for \code{\link[ggseg:ggbrain]{ggseg::geom_brain()}} and 3D vertex indices for
+geometry for \code{\link[ggseg:geom_brain]{ggseg::geom_brain()}} and 3D vertex indices for
 \code{\link[ggseg3d:ggseg3d]{ggseg3d::ggseg3d()}}.
 }
 \examples{
