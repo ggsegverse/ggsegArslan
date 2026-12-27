@@ -4,6 +4,7 @@
   "identifier": "ggsegArslan",
   "description": "Arslan multi-level parcellation atlas for the 'ggseg' ecosystem. Provides a unified 'ggseg_atlas' object with both 2D polygon geometry and 3D vertex indices, for use with 'ggseg' and 'ggseg3d'.",
   "name": "ggsegArslan: Arslan Atlas for the 'ggseg' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegArslan/",
   "codeRepository": "https://github.com/ggsegverse/ggsegArslan",
   "issueTracker": "https://github.com/ggsegverse/ggsegArslan/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -143,7 +144,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "1430.174KB",
+  "fileSize": "1622.425KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegArslan/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegArslan/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegArslan/actions/workflows/R-CMD-check.yaml"
