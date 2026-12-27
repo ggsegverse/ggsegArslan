@@ -42,6 +42,7 @@ pak::pak("ggsegverse/ggsegArslan")
 
 ``` r
 library(ggseg)
+library(ggseg.formats)
 library(ggsegArslan)
 
 plot(arslan())
