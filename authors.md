@@ -12,12 +12,12 @@ Source:
 
 Mowinckel A (2026). *ggsegArslan: Arslan Atlas for the 'ggseg'
 Ecosystem*. R package version 3.0.0,
-<https://github.com/ggsegverse/ggsegArslan>.
+<https://ggsegverse.github.io/ggsegArslan/>.
 
     @Manual{,
       title = {ggsegArslan: Arslan Atlas for the 'ggseg' Ecosystem},
       author = {Athanasia Mo Mowinckel},
       year = {2026},
       note = {R package version 3.0.0},
-      url = {https://github.com/ggsegverse/ggsegArslan},
+      url = {https://ggsegverse.github.io/ggsegArslan/},
     }
