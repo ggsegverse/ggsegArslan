@@ -1,3 +1,7 @@
+# ggsegArslan 3.0.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegArslan 3.0.0
 
 * `arslan` is rebuilt with the current ggseg.extra pipeline as an S7
